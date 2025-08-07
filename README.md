@@ -69,6 +69,17 @@ This project is set up to work seamlessly with various AI coding assistants:
 
 These files contain helpful information for AI tools to understand the project's structure, patterns, and practices.
 
+## Session Persistence
+
+The Todo list now persists between page refreshes within the same browser session. Todos are stored under the `todos` key in `window.sessionStorage`.
+
+Key points:
+
+- State hydrates from storage on app start.
+- All changes to the list trigger a save effect.
+- Invalid or corrupt stored data is safely discarded.
+- If the browser quota is exceeded, the UI displays a non-blocking toast and continues in memory only.
+
 ## License
 
 MIT
