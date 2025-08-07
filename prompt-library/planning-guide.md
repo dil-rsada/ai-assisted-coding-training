@@ -3,12 +3,13 @@
 ## Table of Contents
 
 - [Planning Guide Reference](#planning-guide-reference)
+  - [Table of Contents](#table-of-contents)
   - [Purpose](#purpose)
   - [Planning Process](#planning-process)
-    - [Creating the Plan File](#1-creating-the-plan-file)
-    - [Gather Context and Information](#2-gather-context-and-information)
-    - [Create Task List](#3-create-task-list)
-    - [Define Execution Strategy](#4-define-execution-strategy)
+    - [1. Creating the Plan File](#1-creating-the-plan-file)
+    - [2. Gather Context and Information](#2-gather-context-and-information)
+    - [3. Create Task List](#3-create-task-list)
+    - [4. Define Execution Strategy](#4-define-execution-strategy)
   - [Plan.md Structure](#planmd-structure)
     - [Context](#context)
     - [Task List](#task-list)
